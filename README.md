@@ -1,4 +1,4 @@
-# AI Pharmacy Scraper - Customer Research Tool
+# AI Pharmacy Scraper - Customer Research Tool (WIP)
 
 A comprehensive AI-powered web scraping tool designed for pharmacy customer research and data extraction. This tool combines multiple scraping strategies with local AI processing to automatically gather structured pharmacy information.
 
